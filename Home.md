@@ -2,7 +2,7 @@
 
 Grimoire is a multi-purpose or all-in-one collection of Rappelz Development Tools.
 
-## Current Version:
+## Current Version
 
 **5.1.6 RC9**
 
