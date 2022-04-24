@@ -70,7 +70,7 @@ Below you will find all currently implemented settings broken down by their cate
 | ModifiedXORKey | Key to be used in DataCore operations if UseModifiedXOR is set to true | int[] (array) |
 | ClearOnCreate | If true, newly created data.000 will not be loaded and displayed | bool |
 
-### Data
+### Hasher
 
 | Name | Description | Value-Type |
 |-|-|-|
